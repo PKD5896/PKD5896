@@ -11,7 +11,6 @@
   <a href="https://linkedin.com/in/Prayog-Kumar-Dash"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:prayog5896@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://youtu.be/Er4CW0pQ4jw"><img src="https://img.shields.io/badge/PayFirst%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="PayFirst demo video"/></a>
-  <img src="https://komarev.com/ghpvc/?username=PKD5896&color=7aa2f7&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
